@@ -1,0 +1,17 @@
+<h1>Lista de Contactos</h1>
+
+<input [(ngModel)]="nombre" placeholder="Nombre">
+<br><br>
+
+<input [(ngModel)]="numeroTelefono" placeholder="Teléfono">
+<br><br>
+
+<button (click)="guardar()">Guardar</button>
+
+<hr>
+
+<ul>
+  <li *ngFor="let c of contactos">
+    {{ c.nombre }} - {{ c.numeroTelefono }}
+  </li>
+</ul>
